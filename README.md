@@ -1,19 +1,20 @@
-# python-lab
+# Python Lab
 
 A focused Python workspace for fundamentals, libraries, automation, data analysis, and mini-projects.
 
-## Structure
+## Imported projects
 
-- [`fundamentals/`](./fundamentals/README.md) — Core Python syntax, data types, functions, OOP, modules, and exercises.
-- [`numpy/`](./numpy/README.md) — NumPy practice, arrays, vectorized operations, and numerical computing.
-- [`pandas/`](./pandas/README.md) — Pandas practice, data cleaning, transformation, and analysis.
-- [`matplotlib/`](./matplotlib/README.md) — Matplotlib charts, plotting exercises, and visualization examples.
-- [`automation/`](./automation/README.md) — Python scripts for repetitive tasks and workflow automation.
-- [`data-analysis/`](./data-analysis/README.md) — Small datasets, analysis scripts, and findings.
-- [`mini-projects/`](./mini-projects/README.md) — Small self-contained Python projects.
+- [Python calculator](./fundamentals/python-calculator/) — original calculator source.
+- [Kaun Banega Crorepati](./mini-projects/kaun-banega-crorepati/) — Python quiz game and its README.
 
-## Working conventions
+## Learning folders
 
-- Keep examples small and clearly named.
-- Include requirements and run instructions for projects.
-- Never commit passwords, API keys, tokens, or private data.
+- [Fundamentals](./fundamentals/)
+- [NumPy](./numpy/)
+- [Pandas](./pandas/)
+- [Matplotlib](./matplotlib/)
+- [Automation](./automation/)
+- [Data analysis](./data-analysis/)
+- [Mini-projects](./mini-projects/)
+
+Keep each project self-contained with setup and run instructions. Never commit credentials or API keys.
